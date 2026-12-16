@@ -41,5 +41,6 @@ The dataset contains sales-related information, including order dates, product c
 ## 🚀 Project Outcome
 Developed an Excel dashboard that transforms raw sales data into meaningful visual insights, supporting better understanding of sales performance and business trends.
 
+##AUTHOR : SAHANAA M R ##
 ---
 *Created as part of an internship project.*
